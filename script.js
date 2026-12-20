@@ -38,7 +38,7 @@ document.querySelector('[data-download-pdf]').addEventListener('click', (event) 
       }
     };
 
-    const addLines = (lines, lineHeight = 4.15) => {
+    const addLines = (lines, lineHeight = 4.4) => {
       lines.forEach((line) => {
         ensureSpace(lineHeight);
         doc.text(line, margin, y);
@@ -48,19 +48,19 @@ document.querySelector('[data-download-pdf]').addEventListener('click', (event) 
 
     const addParagraph = (text) => {
       doc.setFont('helvetica', 'normal');
-      doc.setFontSize(9.2);
+      doc.setFontSize(9.6);
       addLines(doc.splitTextToSize(text, contentWidth));
     };
 
     const addBullet = (text) => {
       doc.setFont('helvetica', 'normal');
-      doc.setFontSize(9.2);
+      doc.setFontSize(9.6);
       const lines = doc.splitTextToSize(text, contentWidth - 6);
       lines.forEach((line, index) => {
-        ensureSpace(4.15);
+        ensureSpace(4.4);
         if (index === 0) doc.text('-', margin, y);
         doc.text(line, margin + 6, y);
-        y += 4.15;
+        y += 4.4;
       });
     };
 
@@ -102,7 +102,7 @@ document.querySelector('[data-download-pdf]').addEventListener('click', (event) 
     doc.text('Pekerja Operasional dan Teknis', pageWidth / 2, y, { align: 'center' });
     y += 5.2;
 
-    doc.setFontSize(9.2);
+    doc.setFontSize(9.6);
     doc.text(
       'Cirebon, Jawa Barat | +62-8211-6208-929 | azharridhor@gmail.com',
       pageWidth / 2,
