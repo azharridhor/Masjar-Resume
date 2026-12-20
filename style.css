@@ -94,7 +94,11 @@ h1 {
   cursor: pointer;
 }
 
-.download { background: #f4cf87; color: #2c2107; }
+.download { background: #f4cf87; color: #2c2107; border: 0; }
+.download:disabled { opacity: .7; cursor: wait; }
+body.pdf-mode .page { margin: 0; box-shadow: none; }
+body.pdf-mode .hero-side,
+body.pdf-mode footer { display: none; }
 .print { background: transparent; color: #fff; border: 1px solid rgba(255,255,255,.45); }
 .download:hover, .print:hover { filter: brightness(1.05); }
 

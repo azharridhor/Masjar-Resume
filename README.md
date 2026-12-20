@@ -8,7 +8,7 @@ Website CV dengan pendidikan terakhir **SMK**, terpisah dari CV magang saat kuli
 
 ## Teknologi
 
-Website statis sederhana menggunakan HTML, CSS, dan JavaScript biasa, lalu di-deploy ke GitHub Pages melalui GitHub Actions. Saat deploy, workflow juga membuat file `CV-Azhar-Ridho-Rahmatillah-SMK.pdf` dari halaman CV.
+Website statis sederhana menggunakan HTML, CSS, dan JavaScript biasa, lalu di-deploy ke GitHub Pages dari branch `main` folder root. Tombol **Download CV (PDF)** membuat file `CV-Azhar-Ridho-Rahmatillah-SMK.pdf` langsung di browser.
 
 ## Data yang masih menyusul
 
