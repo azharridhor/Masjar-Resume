@@ -38,7 +38,7 @@ document.querySelector('[data-download-pdf]').addEventListener('click', (event) 
       }
     };
 
-    const addLines = (lines, lineHeight = 4.4) => {
+    const addLines = (lines, lineHeight = 4.9) => {
       lines.forEach((line) => {
         ensureSpace(lineHeight);
         doc.text(line, margin, y);
@@ -57,15 +57,16 @@ document.querySelector('[data-download-pdf]').addEventListener('click', (event) 
       doc.setFontSize(9.6);
       const lines = doc.splitTextToSize(text, contentWidth - 6);
       lines.forEach((line, index) => {
-        ensureSpace(4.4);
+        ensureSpace(4.9);
         if (index === 0) doc.text('-', margin, y);
         doc.text(line, margin + 6, y);
-        y += 4.4;
+        y += 4.9;
       });
+      y += 1.1;
     };
 
     const addHeading = (text) => {
-      y += 3.2;
+      y += 5;
       ensureSpace(9);
       doc.setFont('helvetica', 'bold');
       doc.setFontSize(10.5);
@@ -76,18 +77,18 @@ document.querySelector('[data-download-pdf]').addEventListener('click', (event) 
       doc.setLineWidth(0.35);
       doc.line(margin, y, pageWidth - margin, y);
       doc.setTextColor(0, 0, 0);
-      y += 4.6;
+      y += 5.6;
     };
 
     const addRole = (title, meta) => {
       ensureSpace(9);
       doc.setFont('helvetica', 'bold');
       doc.setFontSize(9.6);
-      addLines(doc.splitTextToSize(title, contentWidth), 4.3);
+      addLines(doc.splitTextToSize(title, contentWidth), 4.8);
       doc.setFont('helvetica', 'italic');
       doc.setFontSize(9);
-      addLines(doc.splitTextToSize(meta, contentWidth), 4.1);
-      y += 0.8;
+      addLines(doc.splitTextToSize(meta, contentWidth), 4.6);
+      y += 1.6;
     };
 
     // Header
@@ -138,7 +139,7 @@ document.querySelector('[data-download-pdf]').addEventListener('click', (event) 
       'Membantu menyusun jadwal kerja, berkoordinasi, dan mengawasi pelaksanaan tugas karyawan.',
     ].forEach(addBullet);
 
-    y += 2;
+    y += 3.5;
     addRole(
       'Peserta PKL / Prakerin - Balai Yasa PT Kereta Api Indonesia (Persero) Tegal',
       'Tegal, Jawa Tengah | 2018',
