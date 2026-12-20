@@ -104,11 +104,11 @@ body.pdf-mode footer { display: none; }
 
 .contact {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: 1.05fr 1.25fr 1.55fr 1.35fr 1.25fr;
   border-bottom: 1px solid var(--line);
 }
 
-.contact div { padding: 18px 22px; border-right: 1px solid var(--line); }
+.contact div { padding: 16px 18px; border-right: 1px solid var(--line); }
 .contact div:last-child { border-right: 0; }
 .contact span {
   display: block;
@@ -118,7 +118,7 @@ body.pdf-mode footer { display: none; }
   letter-spacing: .12em;
   text-transform: uppercase;
 }
-.contact strong { display: block; margin-top: 3px; overflow-wrap: anywhere; }
+.contact strong { display: block; margin-top: 3px; font-size: .92rem; overflow-wrap: anywhere; }
 
 .layout {
   display: grid;
@@ -151,6 +151,10 @@ ul { margin: 8px 0 0; padding-left: 20px; }
   align-items: baseline;
 }
 .date { color: var(--muted); font-size: .9rem; white-space: nowrap; }
+.item + .item { margin-top: 24px; }
+.place { color: var(--muted); font-size: .92rem; }
+.skill-group + .skill-group { margin-top: 18px; }
+.skill-group h3 { font-size: .98rem; color: var(--green); }
 .pending { color: #9a6a16; font-style: italic; }
 .pending-text { color: var(--muted); }
 
@@ -213,11 +217,33 @@ footer {
     border-radius: 0;
     box-shadow: none;
   }
-  .hero { padding: 28px 32px 24px; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
-  h1 { font-size: 2.7rem; }
+  body { font-size: 10.5pt; line-height: 1.38; }
+  .hero { padding: 22px 30px 18px; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  h1 { font-size: 2.35rem; }
+  .role { margin-top: 10px; }
   .hero-side, footer { display: none; }
-  .contact div { padding: 12px 16px; }
-  .layout { grid-template-columns: minmax(0, 1fr) 230px; gap: 28px; padding: 26px 32px; }
-  section { margin-bottom: 24px; break-inside: avoid; }
+  .contact div { padding: 9px 13px; }
+  .layout { grid-template-columns: minmax(0, 1fr) 220px; gap: 26px; padding: 20px 30px 22px; }
+  section { margin-bottom: 18px; }
+  h2 { margin-bottom: 9px; }
+  .item + .item { margin-top: 16px; }
+  .side-column { padding: 16px; }
   a { color: inherit; text-decoration: none; }
 }
+
+/* PDF download: compact layout so a short CV fits one A4 page */
+body.pdf-mode { background: #fff; font-size: 13.5px; line-height: 1.38; }
+body.pdf-mode .page { width: 100%; border: 0; border-radius: 0; }
+body.pdf-mode .hero { padding: 24px 36px 19px; }
+body.pdf-mode .eyebrow { margin-bottom: 9px; }
+body.pdf-mode h1 { font-size: 2.45rem; }
+body.pdf-mode .role { margin-top: 10px; font-size: .98rem; }
+body.pdf-mode .contact div { padding: 9px 14px; }
+body.pdf-mode .layout { grid-template-columns: minmax(0, 1fr) 238px; gap: 28px; padding: 21px 36px 24px; }
+body.pdf-mode section { margin-bottom: 18px; }
+body.pdf-mode h2 { margin-bottom: 9px; padding-bottom: 6px; }
+body.pdf-mode h3 { font-size: 1rem; }
+body.pdf-mode .item + .item { margin-top: 16px; }
+body.pdf-mode ul { margin-top: 5px; }
+body.pdf-mode .side-column { padding: 16px; }
+body.pdf-mode .skill-group + .skill-group { margin-top: 13px; }
