@@ -1,46 +1,21 @@
-# Azhar Ridho Rahmatillah
+# CV Azhar Ridho Rahmatillah — Lulusan SMK
 
-**Lulusan SMK** · Posisi yang dilamar: _menyusul_
+Website CV dengan pendidikan terakhir **SMK**, terpisah dari CV magang saat kuliah di repo `resume-azharridhor`.
 
-- Domisili: _menyusul_
-- WhatsApp: _menyusul_
-- Email: _menyusul_
-- GitHub: [github.com/azharridhor](https://github.com/azharridhor)
+- Website: https://azharridhor.github.io/Masjar-Resume/
+- Download PDF: tersedia melalui tombol **Download CV (PDF)** di website
+- Status data: **menyusul**
 
-> CV ini masih berupa kerangka. Data lengkap akan diperbarui setelah diterima.
+## Teknologi
 
-## Ringkasan
+Website statis sederhana menggunakan HTML, CSS, dan JavaScript biasa, lalu di-deploy ke GitHub Pages melalui GitHub Actions. Saat deploy, workflow juga membuat file `CV-Azhar-Ridho-Rahmatillah-SMK.pdf` dari halaman CV.
 
-_Menyusul setelah data diterima._
+## Data yang masih menyusul
 
-## Pendidikan
+- Posisi dan perusahaan yang dilamar
+- Domisili, WhatsApp, dan email
+- Nama SMK, jurusan, tahun masuk–lulus, dan nilai rata-rata
+- Pengalaman PKL/magang
+- Organisasi, prestasi, proyek, sertifikat, dan keahlian
 
-### _Nama SMK menyusul_
-
-- Jurusan: _menyusul_
-- Tahun masuk–lulus: _menyusul_
-- Nilai rata-rata: _menyusul_
-
-## Pengalaman PKL/Magang
-
-### _Tempat PKL menyusul_
-
-- Tahun: _menyusul_
-- Tugas:
-  - _menyusul_
-
-## Organisasi dan Prestasi
-
-- _Menyusul_
-
-## Proyek
-
-- _Menyusul_
-
-## Sertifikat
-
-- _Menyusul_
-
-## Keahlian
-
-- _Menyusul_
+Isi CV versi teks juga tersedia di [`CV.md`](CV.md).
