@@ -119,7 +119,7 @@ document.querySelector('[data-download-pdf]').addEventListener('click', (event) 
     );
     y += 2.5;
 
-    addHeading('PROFIL PROFESIONAL');
+    addHeading('PROFIL');
     addParagraph(
       'Pekerja operasional dan teknis yang disiplin, teliti, serta siap berkontribusi penuh waktu. ' +
       'Memiliki pengalaman kerja 1-2 tahun di bidang operasional layanan yang mencakup pelayanan pelanggan, ' +

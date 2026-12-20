@@ -5,7 +5,7 @@
 Cirebon, Jawa Barat | [+62-8211-6208-929](https://wa.me/6282116208929) | [azharridhor@gmail.com](mailto:azharridhor@gmail.com)  
 [LinkedIn](https://www.linkedin.com/in/azharridhor/) | [GitHub](https://github.com/azharridhor) | [Website CV](https://azharridhor.github.io/Masjar-Resume/)
 
-## Profil Profesional
+## Profil
 
 Pekerja operasional dan teknis yang disiplin, teliti, serta siap berkontribusi penuh waktu. Memiliki pengalaman kerja 1–2 tahun di bidang operasional layanan yang mencakup pelayanan pelanggan, transaksi harian, administrasi data, hingga koordinasi jadwal dan pengawasan karyawan. Memiliki dasar keterampilan teknis di bidang informatika dan elektronika industri, serta terbiasa mengoperasikan Microsoft Word, Microsoft Excel, dan Google Forms. Cepat beradaptasi, komunikatif, dan mampu bekerja secara mandiri maupun dalam tim.
 

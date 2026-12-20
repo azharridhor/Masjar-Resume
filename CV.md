@@ -8,7 +8,7 @@
 - LinkedIn: [linkedin.com/in/azharridhor](https://www.linkedin.com/in/azharridhor/)
 - GitHub: [github.com/azharridhor](https://github.com/azharridhor)
 
-## Profil Profesional
+## Profil
 
 Pekerja operasional dan teknis yang disiplin, teliti, serta siap berkontribusi penuh waktu. Memiliki pengalaman kerja 1–2 tahun di bidang operasional layanan yang mencakup pelayanan pelanggan, transaksi harian, administrasi data, hingga koordinasi jadwal dan pengawasan karyawan. Memiliki dasar keterampilan teknis di bidang informatika dan elektronika industri, serta terbiasa mengoperasikan Microsoft Word, Microsoft Excel, dan Google Forms. Cepat beradaptasi, komunikatif, dan mampu bekerja secara mandiri maupun dalam tim.
 
