@@ -19,7 +19,7 @@ document.querySelector('[data-download-pdf]').addEventListener('click', (event) 
     const doc = new jsPDF({ unit: 'mm', format: 'a4', orientation: 'portrait' });
 
     doc.setProperties({
-      title: 'CV Azhar Ridho Rahmatillah - Lulusan SMK',
+      title: 'CV Azhar Ridho Rahmatillah',
       author: 'Azhar Ridho Rahmatillah',
       subject: 'Curriculum Vitae - Pekerja Operasional dan Teknis',
       keywords: 'operasional, administrasi, customer service, data entry, Microsoft Excel, Teknik Elektronika Industri',
@@ -167,7 +167,7 @@ document.querySelector('[data-download-pdf]').addEventListener('click', (event) 
       'Komputer dan Aplikasi: Microsoft Word, Microsoft Excel, Google Forms, dasar pemrograman web dan pengelolaan database (PHP, MySQL), serta troubleshooting perangkat lunak dasar.',
     ].forEach(addBullet);
 
-    doc.save('CV-Azhar-Ridho-Rahmatillah-SMK.pdf');
+    doc.save('CV Azhar Ridho Rahmatillah.pdf');
   } catch (error) {
     window.print();
   } finally {

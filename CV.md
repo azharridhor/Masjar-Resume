@@ -1,6 +1,6 @@
 # Azhar Ridho Rahmatillah
 
-**Pekerja Operasional & Teknis · Lulusan SMK Teknik Elektronika Industri**
+**Pekerja Operasional & Teknis**
 
 - Domisili: Cirebon, Jawa Barat
 - WhatsApp: [+62-8211-6208-929](https://wa.me/6282116208929)
