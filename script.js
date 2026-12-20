@@ -1,9 +1,5 @@
 document.querySelector('[data-year]').textContent = new Date().getFullYear();
 
-document.querySelector('[data-print]').addEventListener('click', () => {
-  window.print();
-});
-
 // ATS-friendly PDF: real selectable text, single column, standard headings,
 // no images, tables, icons, or multi-column layout.
 document.querySelector('[data-download-pdf]').addEventListener('click', (event) => {
@@ -73,10 +69,10 @@ document.querySelector('[data-download-pdf]').addEventListener('click', (event) 
       ensureSpace(9);
       doc.setFont('helvetica', 'bold');
       doc.setFontSize(10.5);
-      doc.setTextColor(20, 83, 45);
+      doc.setTextColor(0, 0, 0);
       doc.text(text, margin, y);
       y += 1.8;
-      doc.setDrawColor(183, 121, 31);
+      doc.setDrawColor(0, 0, 0);
       doc.setLineWidth(0.35);
       doc.line(margin, y, pageWidth - margin, y);
       doc.setTextColor(0, 0, 0);
