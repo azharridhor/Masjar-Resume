@@ -20,10 +20,10 @@ document.querySelector('[data-download-pdf]').addEventListener('click', async (e
   try {
     await window.html2pdf()
       .set({
-        margin: [10, 10, 10, 10],
+        margin: [8, 8, 8, 8],
         filename: 'CV-Azhar-Ridho-Rahmatillah-SMK.pdf',
         image: { type: 'jpeg', quality: 0.98 },
-        html2canvas: { scale: 2, useCORS: true, backgroundColor: '#fffdf7' },
+        html2canvas: { scale: 2, useCORS: true, backgroundColor: '#fffdf7', windowWidth: 1200 },
         jsPDF: { unit: 'mm', format: 'a4', orientation: 'portrait' },
         pagebreak: { mode: ['css', 'legacy'] },
       })

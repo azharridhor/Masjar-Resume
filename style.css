@@ -233,12 +233,14 @@ footer {
 
 /* PDF download: compact layout so a short CV fits one A4 page */
 body.pdf-mode { background: #fff; font-size: 13.5px; line-height: 1.38; }
-body.pdf-mode .page { width: 100%; border: 0; border-radius: 0; }
+body.pdf-mode .page { width: 1040px; max-width: none; border: 0; border-radius: 0; }
 body.pdf-mode .hero { padding: 24px 36px 19px; }
 body.pdf-mode .eyebrow { margin-bottom: 9px; }
 body.pdf-mode h1 { font-size: 2.45rem; }
 body.pdf-mode .role { margin-top: 10px; font-size: .98rem; }
 body.pdf-mode .contact div { padding: 9px 14px; }
+body.pdf-mode .contact strong { font-size: .84rem; }
+body.pdf-mode .contact a { overflow-wrap: anywhere; }
 body.pdf-mode .layout { grid-template-columns: minmax(0, 1fr) 238px; gap: 28px; padding: 21px 36px 24px; }
 body.pdf-mode section { margin-bottom: 18px; }
 body.pdf-mode h2 { margin-bottom: 9px; padding-bottom: 6px; }
