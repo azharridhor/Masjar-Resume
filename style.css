@@ -21,11 +21,21 @@ a { color: #111; }
 .hero {
   display: flex;
   justify-content: space-between;
-  align-items: flex-end;
+  align-items: center;
   gap: 32px;
   padding: 40px 44px 28px;
   border-bottom: 3px solid #111;
 }
+
+.profile-photo {
+  width: 132px;
+  height: 176px;
+  object-fit: cover;
+  border: 1px solid #111;
+  flex-shrink: 0;
+}
+
+.hero-text { flex: 1; }
 
 .eyebrow {
   margin: 0 0 10px;
@@ -154,6 +164,7 @@ footer {
   .hero { flex-direction: column; align-items: stretch; padding: 32px 24px 24px; }
   .hero-side { min-width: 0; }
   .badge { align-self: flex-start; }
+  .profile-photo { width: 120px; height: 160px; }
   .contact { grid-template-columns: 1fr 1fr; }
   .contact div { border-bottom: 1px solid #ddd; }
   .layout { padding: 28px 24px 32px; }
